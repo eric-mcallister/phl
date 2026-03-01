@@ -57,12 +57,7 @@ onUnmounted(() => {
   <header class="header">
     <div class="header-inner container">
       <a href="#" class="logo" @click.prevent="scrollToSection('about')">
-        <span class="logo-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M12 2L4 8v6l8 8 8-8V8L12 2z" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M12 8v8M8 12h8" stroke-linecap="round"/>
-          </svg>
-        </span>
+        <img src="/teddy-bear.png" alt="" class="logo-img" width="40" height="40" />
         <span class="logo-text">Pampers Hugs & Luvs</span>
       </a>
       <nav class="nav">
@@ -119,18 +114,12 @@ onUnmounted(() => {
   font-size: 1.25rem;
 }
 
-.logo-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  color: var(--primary);
-}
-
-.logo-icon svg {
-  width: 24px;
-  height: 24px;
+.logo-img {
+  display: block;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
 }
 
 .nav {
