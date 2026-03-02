@@ -7,7 +7,7 @@ const navItems = [
   { label: 'Programs', id: 'programs' },
   { label: 'Impact', id: 'impact' },
   { label: 'Stories', id: 'stories' },
-  { label: 'Get Involved', id: 'get-involved' },
+  { label: 'Volunteer', id: 'volunteer' },
   { label: 'Donate', id: 'donate' },
   { label: 'Blog', id: 'blog' },
   { label: 'Contact', id: 'contact' },

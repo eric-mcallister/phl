@@ -18,7 +18,7 @@ import DonateSection from './components/DonateSection.vue'
       <SectionPlaceholder id="programs" title="Programs" />
       <SectionPlaceholder id="impact" title="Impact" />
       <SectionPlaceholder id="stories" title="Stories" />
-      <SectionPlaceholder id="get-involved" title="Get Involved" />
+      <SectionPlaceholder id="volunteer" title="Volunteer" />
       <DonateSection />
       <SectionPlaceholder id="blog" title="Blog" />
       <SectionPlaceholder id="contact" title="Contact" />
