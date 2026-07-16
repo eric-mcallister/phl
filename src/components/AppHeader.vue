@@ -6,10 +6,10 @@ const navItems = [
   { label: 'Mission', id: 'mission' },
   { label: 'Programs', id: 'programs' },
   { label: 'Impact', id: 'impact' },
-  { label: 'Stories', id: 'stories' },
+  // { label: 'Stories', id: 'stories' },
   { label: 'Volunteer', id: 'volunteer' },
-  { label: 'Donate', id: 'donate' },
-  { label: 'Blog', id: 'blog' },
+  // { label: 'Donate', id: 'donate' },
+  // { label: 'Blog', id: 'blog' },
   { label: 'Contact', id: 'contact' },
 ]
 
@@ -73,13 +73,8 @@ onUnmounted(() => {
         </a>
       </nav>
       <div class="header-actions">
-        <button type="button" class="icon-btn" aria-label="Contact" @click="scrollToSection('contact')">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
-            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 013.07-8.67A2 2 0 0119.4 4h3a2 2 0 012 2.18 19.79 19.79 0 01-3.07 8.67 19.5 19.5 0 01-6 6 19.79 19.79 0 01-8.63 3.07" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </button>
-        <button type="button" class="btn-donate" @click="scrollToSection('donate')">
-          Donate Now
+        <button type="button" class="btn-contact" @click="scrollToSection('contact')">
+          Contact Us
         </button>
       </div>
     </div>
@@ -160,27 +155,7 @@ onUnmounted(() => {
   gap: 0.75rem;
 }
 
-.icon-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  padding: 0;
-  border: none;
-  background: transparent;
-  color: var(--text-muted);
-  cursor: pointer;
-  border-radius: 8px;
-  transition: color 0.2s, background 0.2s;
-}
-
-.icon-btn:hover {
-  color: var(--primary);
-  background: var(--primary-light);
-}
-
-.btn-donate {
+.btn-contact {
   padding: 0.5rem 1.25rem;
   background: var(--primary);
   color: var(--white);
@@ -192,7 +167,7 @@ onUnmounted(() => {
   transition: background 0.2s, transform 0.1s;
 }
 
-.btn-donate:hover {
+.btn-contact:hover {
   background: var(--primary-dark);
 }
 </style>

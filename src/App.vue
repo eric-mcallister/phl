@@ -3,8 +3,14 @@ import AppHeader from './components/AppHeader.vue'
 import HeroSection from './components/HeroSection.vue'
 import StatsSection from './components/StatsSection.vue'
 import ImageSection from './components/ImageSection.vue'
-import SectionPlaceholder from './components/SectionPlaceholder.vue'
-import DonateSection from './components/DonateSection.vue'
+import MissionSection from './components/MissionSection.vue'
+import ProgramsSection from './components/ProgramsSection.vue'
+import ImpactSection from './components/ImpactSection.vue'
+// import StoriesSection from './components/StoriesSection.vue'
+import VolunteerSection from './components/VolunteerSection.vue'
+// import DonateSection from './components/DonateSection.vue'
+// import BlogSection from './components/BlogSection.vue'
+import ContactSection from './components/ContactSection.vue'
 </script>
 
 <template>
@@ -14,14 +20,14 @@ import DonateSection from './components/DonateSection.vue'
       <HeroSection />
       <StatsSection />
       <ImageSection />
-      <SectionPlaceholder id="mission" title="Mission" />
-      <SectionPlaceholder id="programs" title="Programs" />
-      <SectionPlaceholder id="impact" title="Impact" />
-      <SectionPlaceholder id="stories" title="Stories" />
-      <SectionPlaceholder id="volunteer" title="Volunteer" />
-      <DonateSection />
-      <SectionPlaceholder id="blog" title="Blog" />
-      <SectionPlaceholder id="contact" title="Contact" />
+      <MissionSection />
+      <ProgramsSection />
+      <ImpactSection />
+      <!-- <StoriesSection /> -->
+      <VolunteerSection />
+      <!-- <DonateSection /> -->
+      <!-- <BlogSection /> -->
+      <ContactSection />
     </main>
   </div>
 </template>

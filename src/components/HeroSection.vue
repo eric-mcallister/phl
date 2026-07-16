@@ -24,11 +24,8 @@ function scrollTo(id) {
           We believe that every child deserves to be pampered, hugged, and given lots of love. Join us here to be a part of a community where we help children thrive and achieve futures that are limitless.
         </p>
         <div class="cta-row">
-          <button type="button" class="btn btn-primary" @click="scrollTo('donate')">
-            Donate Now
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+          <button type="button" class="btn btn-primary" @click="scrollTo('contact')">
+            Contact Us
           </button>
           <button type="button" class="btn btn-outline" @click="scrollTo('impact')">
             See Our Impact
